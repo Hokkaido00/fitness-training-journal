@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 🔵 Круглый аватар (используем MaterialComponents родитель) -->
+    <style name="CircleImageView" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- 💬 Диалог с синей темой -->
+    <style name="DialogThemeBlue" parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
+        <item name="android:background">#1E1E1E</item>
+        <item name="colorPrimary">#00A8FF</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+    </style>
+    <style name="SpinnerPopupTheme" parent="ThemeOverlay.MaterialComponents">
+        <item name="android:colorBackground">#1E1E1E</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:colorForeground">#FFFFFF</item>
+    </style>
+    <!-- 🔹 Стиль для Spinner с белым текстом (закрытое состояние) -->
+    <style name="SpinnerWhiteText" parent="Widget.AppCompat.Spinner">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="android:colorForeground">#FFFFFF</item>
+        <item name="android:colorControlHighlight">#1A00A8FF</item>
+    </style>
+    <!-- 🔹 Тема для всплывающего меню (тёмная, с белым текстом) -->
+    <style name="PopupMenuDark" parent="Widget.MaterialComponents.PopupMenu">
+        <item name="android:popupBackground">#1E1E1E</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="android:colorForeground">#FFFFFF</item>
+        <item name="android:colorControlHighlight">#1A00A8FF</item>
+        <item name="android:itemBackground">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- 🔹 Альтернатива для ContextMenu (если используешь его) -->
+    <style name="ContextMenuDark" parent="ThemeOverlay.MaterialComponents">
+        <item name="android:colorBackground">#1E1E1E</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="android:itemBackground">?attr/selectableItemBackground</item>
+    </style>
+    <!-- 🔥 Если очень нужны кастомные углы — используй свои имена, НЕ переопределяй Material3 -->
+    <style name="ShapeAppearance.FitnessApp.Corner.Medium" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.FitnessApp.Corner.Large" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>

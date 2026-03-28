@@ -1,0 +1,48 @@
+# === Android (стандартный) ===
+*.iml
+.gradle
+/local.properties
+.idea/              ← ✅ ВОТ ТАК!
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# === Android: дополнения ===
+*.apk
+*.ap_
+*.dex
+*.class
+/app/build/
+gradle-app.setting
+*.hprof
+
+# === КРИТИЧНО: Никогда не коммить! ===
+google-services.json
+*.jks
+*.keystore
+local.properties
+application-secret.properties
+application.properties
+
+# === Spring Boot / Java ===
+*.log
+*.tmp
+/target/
+*.war
+*.ear
+*.jar
+!.gitignore
+/.mvn/
+mvnw
+mvnw.cmd
+
+# === IDE (дополнения) ===
+.vscode/
+*.swp
+*.swo
+*~
+
+# === System ===
+Thumbs.db

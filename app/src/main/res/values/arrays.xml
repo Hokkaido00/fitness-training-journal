@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="goal_options">
+        <item>Набор мышечной массы</item>
+        <item>Повышение силы</item>
+        <item>Похудение</item>
+        <item>Спорт</item>
+    </string-array>
+    <string-array name="activity_levels">
+        <item>Сидячий образ жизни (×1.2)</item>
+        <item>Лёгкая активность (×1.375)</item>
+        <item>Умеренная активность (×1.55)</item>
+        <item>Высокая активность (×1.725)</item>
+        <item>Экстремальная активность (×1.9)</item>
+    </string-array>
+
+    <integer-array name="activity_multipliers">
+        <item>12</item>   <!-- ×1.2 -->
+        <item>1375</item> <!-- ×1.375 -->
+        <item>1550</item> <!-- ×1.55 -->
+        <item>1725</item> <!-- ×1.725 -->
+        <item>1900</item> <!-- ×1.9 -->
+    </integer-array>
+</resources>

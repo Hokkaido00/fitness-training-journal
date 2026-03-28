@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="4dp"
+    android:paddingEnd="12dp"
+    android:background="?attr/selectableItemBackground">
+
+    <!-- 🔹 Иконка приёма пищи -->
+    <ImageView
+        android:id="@+id/imageMealIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_breakfast"
+      />
+
+    <!-- 🔹 Название приёма пищи -->
+    <TextView
+        android:id="@+id/textMealName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Завтрак"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:layout_marginStart="16dp" />
+
+    <!-- 🔹 Кнопка "+" -->
+    <ImageButton
+        android:id="@+id/btnAddMeal"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_plus"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        app:tint="#00A8FF" />
+</LinearLayout>
